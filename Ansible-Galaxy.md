@@ -1,0 +1,1 @@
+Re-usable Ansible content is shared by community on [Ansible Galaxy.](https://galaxyy.ansible.com)
