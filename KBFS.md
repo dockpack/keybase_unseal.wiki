@@ -1,0 +1,1 @@
+Keybase KBFS creates an encrypted shared filesystem for your team.
