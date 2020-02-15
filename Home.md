@@ -1,5 +1,7 @@
-Welcome to the keybase_unseal wiki! 
+Welcome to the keybase_unseal wiki! You can watch the [movie on vimeo.com](https://vimeo.com/391099245) usage of this ansible-role. 
 
+
+# Terminology
 - [[Ansible Galaxy]]
 - [[Ansible Vault]]
 - [[Hardening]]
