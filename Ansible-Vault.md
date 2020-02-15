@@ -3,16 +3,22 @@
 ### Encrypt
 
 ```
-ansible-vault encrypt <filename>
-```
-### Edit
-
-```
-ansible-vault edit <filename>
+ansible-vault encrypt /keybase/team/$KEYBASE_TEAM/vault.json
 ```
 
 ### View
 
 ```
-ansible-vault view <filename>
+ansible-vault view /keybase/team/$KEYBASE_TEAM/vault.json
+```
+
+### Edit with $EDITOR
+
+```
+ansible-vault edit <filename>
+```
+-----
+**Note:** Keybase has a safe place for the ansible-vault password file:
+```
+export ANSIBLE_VAULT_PASSWORD_FILE=/keybase/team/$KEYBASE_TEAM/vault.pass
 ```
