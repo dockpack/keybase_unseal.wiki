@@ -1,3 +1,7 @@
+# Secure SSH server
+
+This is an ansible-role for advancing the security of sshd: [https://github.com/dockpack/secure_ssh](https://github.com/dockpack/secure_ssh)
+
 # Secure SSH keys
 
 ### Protect your ssh key-pairs from brute-forcing with the new key type and file format, use a strong passphrase!
