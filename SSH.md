@@ -5,6 +5,12 @@
 ```
 ssh-keygen -a 100 -t ed25519 -C "$USER@$(hostname)"
 ```
+### ~/.ssh/config
+```
+IdentityFile ~/.ssh/id_ed25519 
+ForwardAgent yes
+HashKnownHosts yes
+```
 
 ### Install your public key on a remote machine.
 
