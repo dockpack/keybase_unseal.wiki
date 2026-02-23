@@ -17,18 +17,19 @@ flowchart TD
 OperatorA([Operator A — Lead])
 OperatorB([Operator B — Security Officer])
 
-subgraph Shamir_Init["Shamir Recovery Shares Init Ceremony"]
-    S1[Voorbereiding [Lijst van custodians - GPG public keys verzameld en geverifieerd - Policy voor threshold bevestigd]
-    S2[BootBao init uitvoeren[- bao operator init[- recovery-shares=5[- recovery-threshold=3[- key-shares=0]
-    S3[Shares verzamelen[- Alle 5 shares veilig opslaan in RAM[- Nooit op disk in plaintext]
-    S4[GPG-encrypt per custodian[- Elke share encrypten met GPG key van custodian[- Output naar individuele files]
-    S5[Distributie[- Encrypted shares op afzonderlijke media[- Fysieke overdracht aan custodians[- Chain-of-custody log]
-    S6[Verificatie[- Custodians bevestigen ontvangst[- Optioneel: test decrypt op air-gapped machine]
-    S7[Documentatie[- Custodian mapping[- GPG fingerprints[- Locatie van fysieke opslag]
-    S8[Opruimen[- RAM-wipe[- Tijdelijke files verwijderen[- Sessielog afsluiten]
+subgraph Shamir_Init["Shamir Recovery Shares Init Ceremony (BAO-015)"]
+    S1[1. Voorbereiding\n- Lijst van custodians\n- GPG public keys verzameld en geverifieerd\n- Policy voor threshold bevestigd]
+    S2[2. BootBao init uitvoeren\n- bao operator init\n- recovery-shares=5\n- recovery-threshold=3\n- key-shares=0]
+    S3[3. Shares verzamelen\n- Alle 5 shares veilig opslaan in RAM\n- Nooit op disk in plaintext]
+    S4[4. GPG-encrypt per custodian\n- Elke share encrypten met GPG key van custodian\n- Output naar individuele files]
+    S5[5. Distributie\n- Encrypted shares op afzonderlijke media\n- Fysieke overdracht aan custodians\n- Chain-of-custody log]
+    S6[6. Verificatie\n- Custodians bevestigen ontvangst\n- Optioneel: test decrypt op air-gapped machine]
+    S7[7. Documentatie\n- Custodian mapping\n- GPG fingerprints\n- Locatie van fysieke opslag]
+    S8[8. Opruimen\n- RAM-wipe\n- Tijdelijke files verwijderen\n- Sessielog afsluiten]
 end
 
 OperatorA --> S1
 OperatorB --> S1
 S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7 --> S8
+
 ```
